@@ -10,4 +10,14 @@ yui
 y
 ui
 yu
-iyiyuiyuiy
+iyiyuiyuiyukukuy
+k
+yuk
+uy
+kyu
+
+kyu
+k
+yuk
+yu
+kyukuk
